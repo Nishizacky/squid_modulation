@@ -1,0 +1,22 @@
+[project]
+name = "squid-modulation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nishizacky", email = "zacky4.net@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pathlib",
+    "plotly",
+    "polars",
+    "pyarrow",
+    "uuid",
+    "pandas"
+]
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
